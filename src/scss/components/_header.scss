@@ -1,0 +1,22 @@
+header{
+    background-color: var(--block-black-color);
+    display: flex;
+    gap: 900px;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    .logo{
+        display: flex;
+        gap: 68px;
+        align-items: center;
+        .header_nav{
+            display: flex;
+            gap: 84px;
+        }
+    }
+    .header_svg{
+        display: flex;
+        align-items: center;
+        gap: 15px;
+    }
+}

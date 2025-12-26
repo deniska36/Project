@@ -1,0 +1,72 @@
+.personal_account{
+    padding-top: 60px;
+    display: flex;
+    gap: 96px;
+    justify-content: center;
+    .left_block{
+        .person{
+            width: 778px;
+            height: 225px;
+            background-color: var(--secondary-block-color);
+            border-radius: 35px;
+            font-size: 36px;
+            font-weight: 500;
+            text-align: center;
+            align-content: center;
+        }
+        .choice_mod{
+            margin-top: 25px;
+            display: grid;
+            gap: 20px;
+            span{
+                font-size: 36px;
+                font-weight: 500;
+            }
+            .choice_mod_vars{
+                display: flex;
+                gap: 44px;
+            }
+        }
+        .task_block{
+            margin-top: 20px;
+            textarea{
+                width: 738px;
+                height: 245px;
+                color: var(--light-text);
+                background-color: var(--secondary-block-color);
+                border: none;
+                border-radius: 20px;
+                font-size: 24px;
+                padding: 20px;
+                resize: none;
+                outline: none;
+            }
+        }
+    }
+    .right_block{
+        .right_block_top{
+            display: flex;
+            align-items: center;
+            gap: 194px;
+            margin-bottom: 20px;
+            div{
+                font-size: 36px;
+            }
+        }
+        .list{
+            display: grid;
+            gap: 36px;
+        }
+        .right_block_down{
+            display: flex;
+            gap: 99px;
+            margin-top: 36px;
+        }
+        .right_block_svg{
+            align-items: center;
+            display: flex;
+            justify-content: center;
+            margin-top: 30px;
+        }
+    }
+}

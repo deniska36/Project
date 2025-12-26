@@ -1,0 +1,98 @@
+.add_student_top{
+    display: flex;
+    justify-content: center;
+    gap: 967px;
+    margin-top: 81px;
+    margin-bottom: 59px;
+}
+.table-wrapper {
+  padding: 20px;
+}
+.add_student{
+    width: 1522px;
+    height: 800px;
+    background-color: var(--input-block-color);
+    border-radius: 10px;
+    padding-top: 20px;
+}
+.table-header {
+  display: grid;
+  grid-template-columns: 3fr 1.5fr 1.2fr 1.2fr 1fr;
+  gap: 2px;
+  margin-bottom: 10px;
+}
+
+.th {
+  background: var(--background-color);
+  border-radius: 10px;
+  padding: 10px 12px;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.icons {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+.table-row:nth-child(odd) {
+  background: var(--input-block-color);
+}
+
+.table-row:nth-child(even) {
+  background: var(--background-color);
+}
+
+.table-row {
+  display: grid;
+  grid-template-columns: 3fr 1.5fr 1.2fr 1.2fr 1fr;
+  gap: 5px;
+  padding: 8px 0;
+  align-items: center;
+  
+}
+
+.td {
+  font-size: 18px;
+}
+
+.fio {
+  padding-left: 16px;
+}
+
+
+
+.done .check {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.assigned .pin {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+
+.actions {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.actions svg {
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+}
+
+.actions.danger {
+  background: var(--red-color);
+  border-radius: 6px;
+  padding: 6px 0;
+  width: 80px;
+  margin-left: 52px;
+}

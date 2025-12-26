@@ -1,0 +1,33 @@
+.mods{
+    width: 830px;
+    height: 200px;
+    border: none;
+    background-color: var(--secondary-block-color);
+    border-radius: 20px;
+    line-height: 29px;
+    cursor: pointer;
+    font-size: 32px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+}
+.mods:active{
+    border: 1px solid var(--red-color);
+    background-color: var(--block-active-color);
+    color: var(--text-active-color);
+}
+.choice{
+    display: grid;
+    gap: 65px;
+    justify-content: center;
+    text-align: center;
+    margin-top: 60px;
+    .choices{
+        display: grid;
+        gap: 65px;
+    }
+    span{
+        font-size: 36px;
+    }
+}

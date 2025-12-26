@@ -1,0 +1,23 @@
+:root{
+
+  /**  Отступы  */
+  --gap-xl: 20px;
+  --gap-l: 15px;
+
+  --padding-block: 20px;
+  --padding-inline: 20px;
+
+  /**  Скругления углов  */
+  --border-radius-default: 20px;
+
+  /**  Основные цвета */
+  --main-text-color: #FFFFFF;
+  --block-black-color: #1F1F24;
+  --background-color: #131217;
+  --red-color: #CF1D1D;
+  --secondary-block-color: #1F1F24;
+  --light-text: #DCDDE4;
+  --block-active-color: rgba(68, 68, 68, 0.5);
+  --text-active-color: rgba(255, 255, 255, 0.5);
+  --input-block-color: rgba(68, 68, 68, 1);
+}

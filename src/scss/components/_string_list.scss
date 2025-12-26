@@ -1,0 +1,22 @@
+.str{
+    width: 779px;
+    height: 92px;
+    display: flex;
+    background-color: var(--secondary-block-color);
+    border-radius: 40px;
+    align-items: center;
+    font-size: 24px;
+    gap: 80px;
+    justify-content: center;
+    .name_std{
+        width: 286px;
+    }
+    .marks{
+        display: flex;
+        gap: 5px;
+    }
+    .pins{
+        display: flex;
+        gap: 5px;
+    }
+}

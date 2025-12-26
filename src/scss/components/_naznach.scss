@@ -1,0 +1,108 @@
+.naznach{
+    display: flex;
+    justify-content: center;
+    margin-top: 53px;
+    gap: 155px;
+    .naznach_left{
+        .task_block{
+            margin-top: 53px;
+            textarea{
+                width: 691px;
+                height: 522px;
+                color: var(--light-text);
+                background-color: var(--secondary-block-color);
+                border: none;
+                border-radius: 20px;
+                font-size: 28px;
+                padding: 20px;
+                resize: none;
+                outline: none;
+            }
+        }
+    }
+}
+.naznach_right{
+  p{
+    font-size: 32px;
+    margin: 0;
+  }
+}
+.table-wrapper2 {
+    width: 760px;
+    height: 731px;
+    background: var(--background-color);
+    overflow: hidden;
+}
+
+.table-header2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 16px;
+    font-size: 18px;
+    background: var(--secondary-block-color);
+}
+
+.select-all {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    justify-content: flex-end;
+}
+
+.table-body {
+    height: calc(731px - 64px);
+    overflow-y: auto;
+}
+
+.table-row2 {
+    display: grid;
+    grid-template-columns: 1fr 120px 100px 150px;
+    align-items: center;
+    padding: 14px 16px;
+    font-size: 18px;
+}
+
+.table-row2:nth-child(even) {
+    background: var(--secondary-block-color);
+}
+
+.icon {
+    width: 36px;
+    height: 36px;
+    margin: 0 auto;
+    align-items: center;
+    display: flex;
+}
+
+.checkbox {
+    width: 22px;
+    height: 22px;
+    border: 2px solid #7cff00;
+    border-radius: 4px;
+    margin: auto;
+    cursor: pointer;
+    position: relative;
+}
+
+.checkbox.checked::after {
+    content: '';
+    position: absolute;
+    width: 10px;
+    height: 6px;
+    border-left: 2px solid #7cff00;
+    border-bottom: 2px solid #7cff00;
+    transform: rotate(-45deg);
+    top: 5px;
+    left: 5px;
+}
+
+
+.table-body::-webkit-scrollbar {
+    width: 6px;
+}
+
+.table-body::-webkit-scrollbar-thumb {
+    background: var(--text-active-color);
+    border-radius: 4px;
+}

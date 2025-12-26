@@ -1,0 +1,14 @@
+.mod{
+    width: 230px;
+    height: 200px;
+    border: none;
+    background-color: var(--secondary-block-color);
+    border-radius: 40px;
+    line-height: 29px;
+    cursor: pointer;
+}
+.mod:active{
+    border: 1px solid var(--red-color);
+    background-color: var(--block-active-color);
+    color: var(--text-active-color);
+}
